@@ -1,0 +1,40 @@
+name: Feature Request
+description: Propose a new capability, surface feature, or driver enhancement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Problem / Use Case
+      description: What agentic or omnichannel messaging workflow does this unlock?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Target Surface(s)
+      multiple: true
+      options:
+        - All Surfaces (Canonical)
+        - WhatsApp Cloud API
+        - Messenger
+        - Instagram (FB Login)
+        - Instagram (IG Direct)
+        - Testing Utilities
+    validations:
+      required: true
+
+  - type: textarea
+    id: meta_reference
+    attributes:
+      label: Meta Graph API Reference / Constraints
+      description: Link to Meta Graph API v27+ docs or note payload/limit constraints across surfaces.
+
+  - type: textarea
+    id: api_design
+    attributes:
+      label: Proposed Canonical API
+      description: How should this look on `AgentEvent`, `AgentResponse`, `CompiledPlan`, or `SocialBridge`?
+      render: python
