@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="meta-agent-bridge banner">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="55%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <radialGradient id="glow-left" cx="22%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-center" cx="50%" cy="50%" r="45%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-right" cx="78%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ig-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#EC4899" />
+      <stop offset="100%" stop-color="#8B5CF6" />
+    </linearGradient>
+    <linearGradient id="curve-wa" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="curve-ms" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="curve-ig" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="curve-out" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.45" />
+    </linearGradient>
+    <pattern id="dots-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1" fill="#CBD5E1" opacity="0.55" />
+    </pattern>
+  </defs>
+
+  <!-- Base Container -->
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#bg-light)" stroke="#E2E8F0" stroke-width="1.5" />
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#dots-light)" />
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#glow-left)" />
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#glow-center)" />
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="url(#glow-right)" />
+
+  <!-- Subtle Horizontal Horizon Hairline -->
+  <line x1="72" y1="150" x2="1128" y2="150" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4 6" />
+
+  <!-- Left: Three Meta Surface Curves Converging to Bridge -->
+  <path d="M 110 88 C 200 88, 225 142, 315 142" fill="none" stroke="url(#curve-wa)" stroke-width="2" />
+  <path d="M 96 150 C 185 150, 225 150, 315 150" fill="none" stroke="url(#curve-ms)" stroke-width="2" />
+  <path d="M 110 212 C 200 212, 225 158, 315 158" fill="none" stroke="url(#curve-ig)" stroke-width="2" />
+
+  <!-- Left Surface Nodes -->
+  <circle cx="110" cy="88" r="11" fill="#FFFFFF" stroke="#10B981" stroke-width="2" />
+  <circle cx="110" cy="88" r="4" fill="#10B981" />
+
+  <circle cx="96" cy="150" r="11" fill="#FFFFFF" stroke="#3B82F6" stroke-width="2" />
+  <circle cx="96" cy="150" r="4" fill="#3B82F6" />
+
+  <circle cx="110" cy="212" r="11" fill="#FFFFFF" stroke="url(#ig-grad)" stroke-width="2" />
+  <circle cx="110" cy="212" r="4" fill="url(#ig-grad)" />
+
+  <!-- Right: Canonical Bridge Output Curves -->
+  <path d="M 885 142 C 975 142, 1000 88, 1090 88" fill="none" stroke="url(#curve-out)" stroke-width="2" />
+  <path d="M 885 150 C 975 150, 1015 150, 1104 150" fill="none" stroke="url(#curve-out)" stroke-width="2" />
+  <path d="M 885 158 C 975 158, 1000 212, 1090 212" fill="none" stroke="url(#curve-out)" stroke-width="2" />
+
+  <!-- Right Agent Nodes -->
+  <rect x="1080" y="78" width="20" height="20" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.75" />
+  <circle cx="1090" cy="88" r="3.5" fill="#0F172A" />
+
+  <rect x="1094" y="140" width="20" height="20" rx="6" fill="#0F172A" />
+  <circle cx="1104" cy="150" r="3.5" fill="#FFFFFF" />
+
+  <rect x="1080" y="202" width="20" height="20" rx="6" fill="#FFFFFF" stroke="#64748B" stroke-width="1.75" />
+  <circle cx="1090" cy="212" r="3.5" fill="#0F172A" />
+
+  <!-- Center Wordmark Card Accent -->
+  <rect x="330" y="76" width="540" height="148" rx="16" fill="#FFFFFF" fill-opacity="0.78" stroke="#E2E8F0" stroke-width="1" />
+
+  <!-- Centered Title & Subtitle -->
+  <text
+    x="600"
+    y="152"
+    text-anchor="middle"
+    font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif"
+    font-size="48"
+    font-weight="750"
+    letter-spacing="-1.2"
+    fill="#0F172A"
+  >meta-agent-bridge</text>
+
+  <text
+    x="600"
+    y="190"
+    text-anchor="middle"
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="12.5"
+    font-weight="600"
+    letter-spacing="2.4"
+    fill="#475569"
+  >WHATSAPP  ·  MESSENGER  ·  INSTAGRAM</text>
+</svg>

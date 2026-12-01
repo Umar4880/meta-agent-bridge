@@ -1,0 +1,50 @@
+{
+  "object": "page",
+  "entry": [
+    {
+      "id": "page_90001",
+      "time": 1764600000123,
+      "messaging": [
+        {
+          "sender": { "id": "psid_111" },
+          "recipient": { "id": "page_90001" },
+          "timestamp": 1764600000123,
+          "message": {
+            "mid": "m_msg_1",
+            "text": "Yes, track order",
+            "quick_reply": { "payload": "TRACK_ORDER" }
+          }
+        },
+        {
+          "sender": { "id": "psid_111" },
+          "recipient": { "id": "page_90001" },
+          "timestamp": 1764600001000,
+          "postback": {
+            "mid": "m_pb_1",
+            "title": "Help Center",
+            "payload": "OPEN_HELP"
+          }
+        },
+        {
+          "sender": { "id": "psid_111" },
+          "recipient": { "id": "page_90001" },
+          "timestamp": 1764600002000,
+          "delivery": {
+            "mids": ["m_out_1", "m_out_2"],
+            "watermark": 1764600002000
+          }
+        },
+        {
+          "sender": { "id": "page_90001" },
+          "recipient": { "id": "psid_111" },
+          "timestamp": 1764600003000,
+          "message": {
+            "is_echo": true,
+            "mid": "m_echo_1",
+            "text": "Agent reply echo"
+          }
+        }
+      ]
+    }
+  ]
+}

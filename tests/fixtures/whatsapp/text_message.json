@@ -1,0 +1,39 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "100000000000001",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550009999",
+              "phone_number_id": "109876543210"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Alex Rivera"
+                },
+                "wa_id": "15551234567"
+              }
+            ],
+            "messages": [
+              {
+                "from": "15551234567",
+                "id": "wamid.HBgLMTU1NTEyMzQ1NjcVAgASGBQzQTEyMzQ1Njc4OTA=",
+                "timestamp": "1764600000",
+                "type": "text",
+                "text": {
+                  "body": "Hello support!"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

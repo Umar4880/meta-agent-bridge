@@ -1,0 +1,58 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "100000000000001",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550009999",
+              "phone_number_id": "109876543210"
+            },
+            "messages": [
+              {
+                "from": "15551234567",
+                "id": "wamid.MEDIA99",
+                "timestamp": "1764600200",
+                "type": "image",
+                "image": {
+                  "id": "9988776655",
+                  "mime_type": "image/jpeg",
+                  "sha256": "abc123",
+                  "caption": "Receipt photo"
+                }
+              },
+              {
+                "from": "15551234567",
+                "id": "wamid.FUTURE01",
+                "timestamp": "1764600201",
+                "type": "future_meta_widget",
+                "future_meta_widget": {
+                  "foo": "bar"
+                }
+              }
+            ],
+            "statuses": [
+              {
+                "id": "wamid.OUT1",
+                "status": "failed",
+                "timestamp": "1764600250",
+                "recipient_id": "15551234567",
+                "errors": [
+                  {
+                    "code": 131047,
+                    "title": "Re-engagement message",
+                    "message": "More than 24 hours have passed"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
