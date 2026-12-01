@@ -7,11 +7,29 @@ name = "meta-agent-bridge"
 version = "0.1.0"
 description = "Agentic-first omnichannel Meta messaging SDK (WhatsApp Cloud API, Messenger, Instagram)"
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Rana Muhammad Umar Javed" },
+]
+keywords = ["meta", "whatsapp", "messenger", "instagram", "ai-agents", "async"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Typing :: Typed",
+]
 requires-python = ">=3.12"
 dependencies = [
     "httpx>=0.27.0",
     "pydantic>=2.0.0",
 ]
+
+[project.urls]
+Homepage = "https://github.com/Umar4880/meta-agent-bridge"
+Repository = "https://github.com/Umar4880/meta-agent-bridge"
+Issues = "https://github.com/Umar4880/meta-agent-bridge/issues"
 
 [dependency-groups]
 dev = [
