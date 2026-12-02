@@ -10,5 +10,14 @@ build/
 *.egg-info/
 .coverage
 htmlcov/
+.env
+.env.*
+!.env.example
 
+#Internal docs and testing
 docs/
+.live-agent-test/
+*.lock
+*.png
+*.jpg
+*.jpeg

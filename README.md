@@ -19,6 +19,7 @@
 [Architecture](#architecture) •
 [Installation](#installation) •
 [Quickstart](#quickstart) •
+[Live Example](#live-example) •
 [Capabilities](#capabilities) •
 [Resumable Sends](#resumable-sends) •
 [Error Handling](#error-handling) •
@@ -238,6 +239,23 @@ ig_direct_creds = InstagramDirectCredentials(
     ig_account_id="ig_acct_777",
 )
 ```
+
+---
+
+## Live Example
+
+A complete, runnable omnichannel Sales & Support AI agent (FastAPI + OpenAI-compatible / NVIDIA NIM tool calling) is included in [`examples/nvidia_sales_agent/`](examples/nvidia_sales_agent/):
+
+- **Single `/webhook` endpoint** handling WhatsApp Cloud API, Messenger, Instagram (FB Login), and Instagram Direct Login
+- **Channel-neutral AI replies** (`search_products`, `lookup_order`, `create_support_ticket`) with `MARK_READ`, `TYPING_ON`, interactive `Choice` buttons/quick replies, and `bridge.media` downloads
+
+```bash
+cd examples/nvidia_sales_agent
+cp .env.example .env
+uv sync && uv run uvicorn app:app --host 127.0.0.1 --port 8000
+```
+
+See [`examples/nvidia_sales_agent/README.md`](examples/nvidia_sales_agent/README.md) for environment variables and Meta App webhook setup.
 
 ---
 
